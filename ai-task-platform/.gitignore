@@ -1,0 +1,37 @@
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.*.local
+backend/.env
+worker/.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# React build
+frontend/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kubernetes secrets with real values
+# k8s/secrets/secrets.yaml  ← use Sealed Secrets instead
